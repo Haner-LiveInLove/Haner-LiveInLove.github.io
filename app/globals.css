@@ -358,6 +358,20 @@ h2 {
   font-size: 15px;
 }
 
+.profile-links a,
+.profile-links button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  white-space: nowrap;
+}
+
+.profile-links svg {
+  width: 1em;
+  height: 1em;
+  flex: none;
+}
+
 .profile-links button {
   padding: 0;
   color: inherit;

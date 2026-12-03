@@ -208,13 +208,36 @@ export default function Home() {
               I am seeking Ph.D. or M.Phil. opportunities starting in Spring or Fall 2027.
             </p>
             <div className="profile-links" aria-label="Profile links">
-              <a href="https://github.com/Haner-LiveInLove">GitHub</a>
+              <a href="https://github.com/Haner-LiveInLove">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+                </svg>
+                GitHub
+              </a>
               <span aria-hidden="true">/</span>
-              <a href="mailto:junhan.wang0805@gmail.com">Email</a>
+              <a href="mailto:junhan.wang0805@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                  <rect x="2" y="5" width="20" height="14" rx="2" />
+                  <path d="m3 6 9 7 9-7" strokeLinejoin="round" />
+                </svg>
+                Email
+              </a>
               <span aria-hidden="true">/</span>
-              <a href="https://scholar.google.com/citations?hl=en&user=WQlEOv0AAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>
+              <a href="https://scholar.google.com/citations?hl=en&user=WQlEOv0AAAAJ" target="_blank" rel="noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0 0 9.5l4.84 3.94a8 8 0 0 1 14.32 0L24 9.5Z" />
+                  <circle cx="12" cy="17" r="7" />
+                </svg>
+                Google Scholar
+              </a>
               <span aria-hidden="true">/</span>
-              <button type="button" onClick={() => setWechatOpen(true)}>WeChat</button>
+              <button type="button" onClick={() => setWechatOpen(true)}>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path fillRule="evenodd" d="M9 2C4 2 .5 5.2.5 9.1c0 2.1 1.1 4 3 5.3l-.8 2.8 3.1-1.6c.9.3 1.9.5 3 .5a6 6 0 0 1-.1-1.1c0-4 3.7-7.2 8.3-7.2h.4C16.6 4.4 13.2 2 9 2ZM5.8 6.1a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm6.3 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z" />
+                  <path fillRule="evenodd" d="M17 9c-4 0-7.1 2.7-7.1 6s3.2 6 7.1 6c.8 0 1.6-.1 2.3-.3l2.7 1.4-.7-2.4c1.7-1.1 2.7-2.8 2.7-4.7 0-3.3-3.1-6-7-6Zm-2.5 3.2a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8Zm5 0a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8Z" />
+                </svg>
+                WeChat
+              </button>
             </div>
           </div>
         </section>
