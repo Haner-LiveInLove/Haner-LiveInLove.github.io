@@ -1,6 +1,15 @@
 @import "tailwindcss";
 
 @font-face {
+  font-family: "LXGW WenKai TC";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/lxgw-wenkai-name.ttf") format("truetype");
+  unicode-range: U+4FCA, U+738B, U+7FF0;
+}
+
+@font-face {
   font-family: "Fraunces";
   font-style: normal;
   font-weight: 600 700;
@@ -302,22 +311,22 @@ h2 {
 
 .hero h1 {
   display: flex;
-  flex-wrap: wrap;
   align-items: baseline;
-  column-gap: .58em;
-  margin-bottom: 6px;
+  gap: 0.3em;
+  margin-bottom: 10px;
   font-size: clamp(38px, 5vw, 52px);
   font-weight: 600;
   letter-spacing: -0.035em;
+  white-space: nowrap;
 }
 
 .chinese-name {
   color: var(--slate);
-  font-family: "Songti SC", "Noto Serif CJK SC", "STSong", serif;
-  font-size: 1em;
-  font-weight: 600;
-  letter-spacing: .04em;
-  white-space: nowrap;
+  font-family: "LXGW WenKai TC", "Kaiti SC", KaiTi, "Songti SC", serif;
+  font-size: clamp(1.125rem, 0.8em, 10.0rem);
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0.16em;
 }
 
 .email {
@@ -1055,7 +1064,8 @@ footer p {
   }
 
   .hero h1 {
-    font-size: 40px;
+    gap: 0.22em;
+    font-size: clamp(28px, 9vw, 40px);
   }
 
   .page-section {
