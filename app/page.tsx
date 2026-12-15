@@ -25,7 +25,7 @@ const publications: Publication[] = [
     venue: "The Conference on Robot Learning (CoRL) · 2026",
     distinction: {
       label: "Oral",
-      detail: "Top 21 of 687 accepted papers (3.1%), from 2,094 submissions",
+      detail: "Top 21 of 687 accepted papers (3.1%), from 2,094 submissions (1.0%)",
     },
     abstract:
       "OpenDexGrasp is a unified data and generative modeling framework that grounds free-form functional intent in visual and geometric observations to generate executable, task-consistent dexterous grasps.",
@@ -202,10 +202,10 @@ export default function Home() {
               advised by <a href="https://zsdonghao.github.io/">Prof. Hao Dong</a>. Prior to this, I received my bachelor&apos;s degree in Telecommunication Engineering from <a href="https://www.sysu.edu.cn/">Sun Yat-sen University</a>.
             </p>
             <p>
-              My research interests lie in agentic robot learning, with a particular focus on generalist and dexterous manipulation.
+              My research interests lie in robot learning, with a particular focus on generalist and dexterous manipulation.
             </p>
             <p className="opportunity-note">
-              I am seeking Ph.D. or M.Phil. opportunities starting in Spring or Fall 2027.
+              I am seeking Ph.D. or M.Phil. opportunities starting in Fall 2027.
             </p>
             <div className="profile-links" aria-label="Profile links">
               <a href="https://github.com/Haner-LiveInLove">
@@ -249,7 +249,6 @@ export default function Home() {
             </div>
           </header>
           <div className="rule" />
-          <p className="subsection-label">Dexterous Manipulation · Policy Learning · VLA</p>
 
           <div className="publication-list">
             {publications.map((publication) => (

@@ -299,8 +299,7 @@ h2 {
   padding-top: 4px;
 }
 
-.section-kicker,
-.subsection-label {
+.section-kicker {
   margin-bottom: 7px;
   color: var(--slate);
   font-size: 12px;
@@ -437,10 +436,6 @@ h2 {
   height: 1px;
   margin: 10px 0 24px;
   background: var(--line);
-}
-
-.subsection-label {
-  margin-bottom: 24px;
 }
 
 .publication {
